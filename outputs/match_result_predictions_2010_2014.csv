@@ -1,0 +1,129 @@
+Year,MatchID,StageFamily,HomeTeam,AwayTeam,HomeGoals,AwayGoals,GoalResult,Predicted_logistic_regression,Predicted_random_forest,BestModelPrediction
+2010,300061454,Group,South Africa,Mexico,1,1,Draw,Draw,Away win,Away win
+2010,300061453,Group,Uruguay,France,0,0,Draw,Away win,Draw,Draw
+2010,300061459,Group,Korea Republic,Greece,2,0,Home win,Draw,Home win,Home win
+2010,300061460,Group,Argentina,Nigeria,1,0,Home win,Draw,Home win,Home win
+2010,300061466,Group,England,USA,1,1,Draw,Draw,Draw,Draw
+2010,300061465,Group,Algeria,Slovenia,0,1,Away win,Away win,Home win,Home win
+2010,300061471,Group,Serbia,Ghana,0,1,Away win,Draw,Home win,Home win
+2010,300111116,Group,Germany,Australia,4,0,Home win,Home win,Home win,Home win
+2010,300061478,Group,Netherlands,Denmark,2,0,Home win,Draw,Draw,Draw
+2010,300061477,Group,Japan,Cameroon,1,0,Home win,Away win,Draw,Draw
+2010,300061484,Group,Italy,Paraguay,1,1,Draw,Draw,Home win,Home win
+2010,300061483,Group,New Zealand,Slovakia,1,1,Draw,Away win,Draw,Draw
+2010,300061489,Group,Cote d'Ivoire,Portugal,0,0,Draw,Draw,Draw,Draw
+2010,300061490,Group,Brazil,Korea DPR,2,1,Home win,Home win,Home win,Home win
+2010,300061495,Group,Honduras,Chile,0,1,Away win,Draw,Away win,Away win
+2010,300111112,Group,Spain,Switzerland,0,1,Away win,Draw,Home win,Home win
+2010,300061452,Group,South Africa,Uruguay,0,3,Away win,Draw,Away win,Away win
+2010,300061458,Group,Argentina,Korea Republic,4,1,Home win,Draw,Draw,Draw
+2010,300061457,Group,Greece,Nigeria,2,1,Home win,Away win,Draw,Draw
+2010,300061451,Group,France,Mexico,0,2,Away win,Draw,Draw,Draw
+2010,300061470,Group,Germany,Serbia,0,1,Away win,Home win,Home win,Home win
+2010,300061463,Group,Slovenia,USA,2,2,Draw,Away win,Away win,Away win
+2010,300061464,Group,England,Algeria,0,0,Draw,Draw,Home win,Home win
+2010,300111117,Group,Netherlands,Japan,1,0,Home win,Draw,Home win,Home win
+2010,300061469,Group,Ghana,Australia,1,1,Draw,Away win,Home win,Home win
+2010,300061475,Group,Cameroon,Denmark,1,2,Away win,Away win,Away win,Away win
+2010,300061481,Group,Slovakia,Paraguay,0,2,Away win,Draw,Away win,Away win
+2010,300061482,Group,Italy,New Zealand,1,1,Draw,Home win,Home win,Home win
+2010,300061488,Group,Brazil,Cote d'Ivoire,3,1,Home win,Home win,Home win,Home win
+2010,300061487,Group,Portugal,Korea DPR,7,0,Home win,Home win,Draw,Draw
+2010,300061493,Group,Chile,Switzerland,1,0,Home win,Draw,Draw,Draw
+2010,300061494,Group,Spain,Honduras,2,0,Home win,Home win,Home win,Home win
+2010,300061449,Group,France,South Africa,1,2,Away win,Away win,Home win,Home win
+2010,300061450,Group,Mexico,Uruguay,0,1,Away win,Away win,Away win,Away win
+2010,300061455,Group,Greece,Argentina,0,2,Away win,Away win,Away win,Away win
+2010,300111115,Group,Nigeria,Korea Republic,2,2,Draw,Away win,Draw,Draw
+2010,300061461,Group,USA,Algeria,1,0,Home win,Draw,Draw,Draw
+2010,300061462,Group,Slovenia,England,0,1,Away win,Away win,Away win,Away win
+2010,300061467,Group,Australia,Serbia,2,1,Home win,Draw,Away win,Away win
+2010,300061468,Group,Ghana,Germany,0,1,Away win,Away win,Away win,Away win
+2010,300061479,Group,Paraguay,New Zealand,0,0,Draw,Home win,Draw,Draw
+2010,300061480,Group,Slovakia,Italy,3,2,Home win,Away win,Away win,Away win
+2010,300061473,Group,Cameroon,Netherlands,1,2,Away win,Away win,Away win,Away win
+2010,300061474,Group,Denmark,Japan,1,3,Away win,Draw,Home win,Home win
+2010,300061486,Group,Korea DPR,Cote d'Ivoire,0,3,Away win,Away win,Away win,Away win
+2010,300111111,Group,Portugal,Brazil,0,0,Draw,Away win,Away win,Away win
+2010,300061491,Group,Chile,Spain,1,2,Away win,Away win,Away win,Away win
+2010,300061492,Group,Switzerland,Honduras,0,0,Draw,Draw,Draw,Draw
+2010,300061504,Round of 16,Uruguay,Korea Republic,2,1,Home win,Away win,Draw,Draw
+2010,300061503,Round of 16,USA,Ghana,1,2,Away win,Away win,Away win,Away win
+2010,300061501,Round of 16,Germany,England,4,1,Home win,Away win,Draw,Draw
+2010,300061502,Round of 16,Argentina,Mexico,3,1,Home win,Away win,Home win,Home win
+2010,300111113,Round of 16,Netherlands,Slovakia,2,1,Home win,Home win,Home win,Home win
+2010,300061500,Round of 16,Brazil,Chile,3,0,Home win,Home win,Home win,Home win
+2010,300061497,Round of 16,Paraguay,Japan,0,0,Draw,Away win,Draw,Draw
+2010,300061498,Round of 16,Spain,Portugal,1,0,Home win,Away win,Draw,Draw
+2010,300061507,Quarter-finals,Netherlands,Brazil,2,1,Home win,Away win,Away win,Away win
+2010,300061508,Quarter-finals,Uruguay,Ghana,1,1,Draw,Home win,Home win,Home win
+2010,300061505,Quarter-finals,Argentina,Germany,0,4,Away win,Away win,Away win,Away win
+2010,300061506,Quarter-finals,Paraguay,Spain,0,1,Away win,Away win,Away win,Away win
+2010,300061512,Semi-finals,Uruguay,Netherlands,2,3,Away win,Away win,Draw,Draw
+2010,300111114,Semi-finals,Germany,Spain,0,1,Away win,Away win,Draw,Draw
+2010,300061510,Match for third place,Uruguay,Germany,2,3,Away win,Away win,Away win,Away win
+2010,300061509,Final,Netherlands,Spain,0,1,Away win,Away win,Draw,Draw
+2014,300186456,Group,Brazil,Croatia,3,1,Home win,Home win,Home win,Home win
+2014,300186492,Group,Mexico,Cameroon,1,0,Home win,Draw,Draw,Draw
+2014,300186510,Group,Spain,Netherlands,1,5,Away win,Draw,Draw,Draw
+2014,300186473,Group,Chile,Australia,3,1,Home win,Draw,Draw,Draw
+2014,300186471,Group,Colombia,Greece,3,0,Home win,Draw,Home win,Home win
+2014,300186489,Group,Uruguay,Costa Rica,1,3,Away win,Draw,Home win,Home win
+2014,300186513,Group,England,Italy,1,2,Away win,Away win,Draw,Draw
+2014,300186507,Group,Cote d'Ivoire,Japan,2,1,Home win,Draw,Draw,Draw
+2014,300186494,Group,Switzerland,Ecuador,2,1,Home win,Draw,Draw,Draw
+2014,300186496,Group,France,Honduras,3,0,Home win,Draw,Home win,Home win
+2014,300186477,Group,Argentina,Bosnia and Herzegovina,2,1,Home win,Home win,Home win,Home win
+2014,300186475,Group,Germany,Portugal,4,0,Home win,Draw,Home win,Home win
+2014,300186505,Group,Iran,Nigeria,0,0,Draw,Away win,Away win,Away win
+2014,300186512,Group,Ghana,USA,1,2,Away win,Away win,Draw,Draw
+2014,300186479,Group,Belgium,Algeria,2,1,Home win,Draw,Draw,Draw
+2014,300186509,Group,Brazil,Mexico,0,0,Draw,Draw,Home win,Home win
+2014,300186499,Group,Russia,Korea Republic,1,1,Draw,Draw,Away win,Away win
+2014,300186478,Group,Australia,Netherlands,2,3,Away win,Away win,Away win,Away win
+2014,300186498,Group,Spain,Chile,0,2,Away win,Draw,Home win,Home win
+2014,300186453,Group,Cameroon,Croatia,0,4,Away win,Away win,Away win,Away win
+2014,300186468,Group,Colombia,Cote d'Ivoire,2,1,Home win,Draw,Draw,Draw
+2014,300186486,Group,Uruguay,England,2,1,Home win,Away win,Draw,Draw
+2014,300186454,Group,Japan,Greece,0,0,Draw,Draw,Home win,Home win
+2014,300186500,Group,Italy,Costa Rica,0,1,Away win,Draw,Home win,Home win
+2014,300186514,Group,Switzerland,France,2,5,Away win,Away win,Away win,Away win
+2014,300186463,Group,Honduras,Ecuador,1,2,Away win,Draw,Draw,Draw
+2014,300186466,Group,Argentina,Iran,1,0,Home win,Draw,Home win,Home win
+2014,300186493,Group,Germany,Ghana,2,2,Draw,Draw,Home win,Home win
+2014,300186511,Group,Nigeria,Bosnia and Herzegovina,1,0,Home win,Home win,Draw,Draw
+2014,300186481,Group,Belgium,Russia,1,0,Home win,Draw,Draw,Draw
+2014,300186495,Group,Korea Republic,Algeria,2,4,Away win,Draw,Draw,Draw
+2014,300186483,Group,USA,Portugal,2,2,Draw,Away win,Draw,Draw
+2014,300186467,Group,Australia,Spain,0,3,Away win,Away win,Away win,Away win
+2014,300186470,Group,Netherlands,Chile,2,0,Home win,Draw,Draw,Draw
+2014,300186452,Group,Croatia,Mexico,1,3,Away win,Away win,Away win,Away win
+2014,300186472,Group,Cameroon,Brazil,1,4,Away win,Away win,Away win,Away win
+2014,300186465,Group,Italy,Uruguay,0,1,Away win,Draw,Home win,Home win
+2014,300186484,Group,Costa Rica,England,0,0,Draw,Away win,Away win,Away win
+2014,300186457,Group,Japan,Colombia,1,4,Away win,Away win,Draw,Draw
+2014,300186455,Group,Greece,Cote d'Ivoire,2,1,Home win,Away win,Away win,Away win
+2014,300186458,Group,Nigeria,Argentina,2,3,Away win,Away win,Away win,Away win
+2014,300186464,Group,Bosnia and Herzegovina,Iran,3,1,Home win,Draw,Away win,Away win
+2014,300186482,Group,Honduras,Switzerland,0,3,Away win,Away win,Away win,Away win
+2014,300186515,Group,Ecuador,France,0,0,Draw,Away win,Away win,Away win
+2014,300186469,Group,USA,Germany,0,1,Away win,Away win,Away win,Away win
+2014,300186476,Group,Portugal,Ghana,2,1,Home win,Draw,Home win,Home win
+2014,300186480,Group,Korea Republic,Belgium,0,1,Away win,Away win,Away win,Away win
+2014,300186506,Group,Algeria,Russia,1,1,Draw,Away win,Away win,Away win
+2014,300186487,Round of 16,Brazil,Chile,1,1,Draw,Home win,Home win,Home win
+2014,300186491,Round of 16,Colombia,Uruguay,2,0,Home win,Away win,Away win,Away win
+2014,300186508,Round of 16,Netherlands,Mexico,2,1,Home win,Away win,Home win,Home win
+2014,300186459,Round of 16,Costa Rica,Greece,1,1,Draw,Away win,Home win,Home win
+2014,300186462,Round of 16,France,Nigeria,2,0,Home win,Away win,Home win,Home win
+2014,300186460,Round of 16,Germany,Algeria,2,1,Home win,Home win,Home win,Home win
+2014,300186503,Round of 16,Argentina,Switzerland,1,0,Home win,Away win,Home win,Home win
+2014,300186497,Round of 16,Belgium,USA,2,1,Home win,Away win,Draw,Draw
+2014,300186485,Quarter-finals,France,Germany,0,1,Away win,Away win,Away win,Away win
+2014,300186461,Quarter-finals,Brazil,Colombia,2,1,Home win,Home win,Home win,Home win
+2014,300186504,Quarter-finals,Argentina,Belgium,1,0,Home win,Draw,Draw,Draw
+2014,300186488,Quarter-finals,Netherlands,Costa Rica,0,0,Draw,Home win,Home win,Home win
+2014,300186474,Semi-finals,Brazil,Germany,1,7,Away win,Draw,Away win,Away win
+2014,300186490,Semi-finals,Netherlands,Argentina,0,0,Draw,Away win,Away win,Away win
+2014,300186502,Play-off,Brazil,Netherlands,0,3,Away win,Home win,Away win,Away win
+2014,300186501,Final,Germany,Argentina,1,0,Home win,Draw,Draw,Draw

@@ -1,0 +1,13 @@
+Question,VariableA,VariableB,Method,N,Coefficient,PValue,Significance
+Correlation between tournament year and GoalsPerMatch.,Year,GoalsPerMatch,Pearson,20,-0.7837922662659422,4.337414902280277e-05,statistically significant at 0.1%
+Correlation between tournament year and GoalsPerMatch.,Year,GoalsPerMatch,Spearman,20,-0.8510160422660787,1.973977384833076e-06,statistically significant at 0.1%
+Correlation between tournament year and GoalsScored.,Year,GoalsScored,Pearson,20,0.8298856914264556,6.0031480692331195e-06,statistically significant at 0.1%
+Correlation between tournament year and GoalsScored.,Year,GoalsScored,Spearman,20,0.868649405788244,6.795887790364657e-07,statistically significant at 0.1%
+Correlation between tournament year and QualifiedTeams.,Year,QualifiedTeams,Pearson,20,0.8955654042161381,9.554477148458219e-08,statistically significant at 0.1%
+Correlation between tournament year and QualifiedTeams.,Year,QualifiedTeams,Spearman,20,0.936909843952337,1.194645247055993e-09,statistically significant at 0.1%
+Correlation between tournament year and MatchesPlayed.,Year,MatchesPlayed,Pearson,20,0.9724734375216454,7.798781563880514e-13,statistically significant at 0.1%
+Correlation between tournament year and MatchesPlayed.,Year,MatchesPlayed,Spearman,20,0.97493931927755,3.3813709600769815e-13,statistically significant at 0.1%
+Correlation between tournament year and Attendance.,Year,Attendance,Pearson,20,0.9531581856000068,8.695358687758251e-11,statistically significant at 0.1%
+Correlation between tournament year and Attendance.,Year,Attendance,Spearman,20,0.9518796992481202,1.1028078978991561e-10,statistically significant at 0.1%
+Correlation between tournament expansion and scoring rate.,QualifiedTeams,GoalsPerMatch,Pearson,20,-0.6101450020247949,0.004279380233899344,statistically significant at 1%
+Correlation between tournament expansion and scoring rate.,QualifiedTeams,GoalsPerMatch,Spearman,20,-0.7675690225465379,7.799830756102704e-05,statistically significant at 0.1%

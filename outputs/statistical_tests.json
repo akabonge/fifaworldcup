@@ -1,0 +1,29 @@
+{
+  "goals_per_match_linear_slope_per_decade": -0.267408332967243,
+  "goals_per_match_linear_r2": 0.6143303166583016,
+  "host_win_rate_test": {
+    "chi_square": 35.02685597040433,
+    "p_value": 3.251891829830134e-09,
+    "degrees_of_freedom": 1,
+    "observed": {
+      "0": {
+        "false": 959,
+        "true": 37
+      },
+      "1": {
+        "false": 600,
+        "true": 76
+      }
+    },
+    "expected": [
+      [
+        928.6866028708134,
+        630.3133971291866
+      ],
+      [
+        67.3133971291866,
+        45.686602870813395
+      ]
+    ]
+  }
+}

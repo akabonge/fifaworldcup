@@ -1,0 +1,8 @@
+Question,Predictor,Outcome,N,Slope,Intercept,CorrelationR,RSquared,PValue,Significance
+Linear trend for GoalsPerMatch over time.,Year,GoalsPerMatch,20,-0.026740833296724293,55.91364838804555,-0.783792266265942,0.6143303166583013,4.337414902280318e-05,statistically significant at 0.1%
+Linear trend for GoalsScored over time.,Year,GoalsScored,20,1.0696088522902725,-1993.3135615028298,0.8298856914264554,0.6887102608343659,6.003148069233183e-06,statistically significant at 0.1%
+Linear trend for QualifiedTeams over time.,Year,QualifiedTeams,20,0.2544390118373649,-481.2161605764282,0.8955654042161381,0.8020373932288147,9.554477148458218e-08,statistically significant at 0.1%
+Linear trend for MatchesPlayed over time.,Year,MatchesPlayed,20,0.65452907874421,-1250.7640247040658,0.9724734375216453,0.9457045866851653,7.798781563881067e-13,statistically significant at 0.1%
+Linear trend for LogAttendance over time.,Year,LogAttendance,20,0.026995780440587678,-39.07794780991165,0.9504150886200918,0.903288840676737,1.4366575328646015e-10,statistically significant at 0.1%
+Trend in African team count over time.,Year,AfricanTeams,20,0.07211785898095727,-140.46834791559442,0.8725443701377054,0.761333677859005,5.260467590964504e-07,statistically significant at 0.1%
+Trend in African share of qualified teams over time.,Year,AfricaShare,20,0.00224966224909933,-4.3707580095213565,0.8783422633094408,0.771485131515551,3.5367953183944456e-07,statistically significant at 0.1%
